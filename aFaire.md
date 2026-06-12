@@ -2,26 +2,25 @@ Framework Spring
 2 espaces de travail
 	- test : utilise jar
 	- framework => jar
-- on ne deploie pas le framework en tomcat mais le test oui
+- on ne déploie pas le framework en Tomcat mais le test oui
 
 Framework Spring MVC
 - sprint0 : S0
 Utilisation de git (gitflow)
-	- branche s0, clone, pull request, merge, supprimer la branche apres
-	=> page liste pull request avec date, nbre de sprint = nbre de pull request respectant le delai 
+	- branche s0, clone, pull request, merge, supprimer la branche après
+	=> page liste pull request avec date, nbre de sprint = nbre de pull request respectant le délai
 
-S0 : 
-- servelt : FrontControllerServelt
+S0 :
+- servlet : FrontControllerServlet
 	- url : getUrl()
 	- doGet
-	- doPost : printwriter
-	- process request
-=> tous les requetes passe par ce servelt
-=> return en jar/classpath
-- retourner le jar aux tests
-- app test : web.xml: y declarer le servlet cree dans le framework, et donner le path , urlparam
-=> resultat attendu : navigateur : aaa -> aaa
+	- doPost : PrintWriter
+	- processRequest
+=> toutes les requêtes passent par ce servlet
+=> retourne en jar/classpath
+- créer un script qui génère le jar
+- fournir le jar au test
+- app test : web.xml : y déclarer le servlet créé dans le framework, et donner le path, urlparam
+=> résultat attendu : navigateur : aaa -> aaa
 
-script : pour que le framework retourne des jar 
-
-	
+script : pour que le framework génère un jar
